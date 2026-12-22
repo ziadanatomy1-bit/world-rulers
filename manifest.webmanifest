@@ -1,0 +1,23 @@
+{
+  "name": "World Rulers: Earth to Galaxy",
+  "short_name": "World Rulers",
+  "description": "Free cartoon strategy game: choose your president, listen to your citizens, conquer Earth, then Mars, the Moon and the galaxy. English & Espa\u00f1ol. No ads, no real money.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b1f3b",
+  "theme_color": "#1b1f3b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
