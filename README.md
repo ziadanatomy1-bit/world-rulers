@@ -1,6 +1,6 @@
 # World Rulers: Earth to Galaxy
 
-**[▶ Play free in your browser / Juega gratis en tu navegador](https://ziadanatomy1-bit.github.io/world-rulers/)**
+**[▶ Play free in your browser / Juega gratis en tu navegador](https://claude.ai/artifact/PMdLkTpxNnKaCXEUkKn18m)**
 
 ![World Rulers logo](icon-192.png)
 
@@ -12,7 +12,7 @@ Trailers: [English](world-rulers-trailer-en.mp4) • [Español](world-rulers-tra
 
 ## About this repository
 
-This is the finished website, served by GitHub Pages. The whole game is one file, `index.html`, and it runs in your browser. Your progress is saved on your own device.
+This is the finished website, ready for any static web host. The whole game is one file, `index.html`, and it runs in your browser. Your progress is saved on your own device.
 
 World leaders and countries are shown as neutral cartoon gameplay labels. They are not endorsements, and country bonuses are made-up game rules.
 
